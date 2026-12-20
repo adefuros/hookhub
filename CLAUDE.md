@@ -23,3 +23,7 @@ This is a fresh `create-next-app` scaffold. The only commit is the initial one, 
   - Turbopack runs `*.css` through `@tailwindcss/turbopack`, so there is no PostCSS config.
 - **Styling:** Tailwind v4 with CSS-first config and no `tailwind.config.*`. `app/globals.css` uses `@import "tailwindcss"` and maps the CSS variables (`--background`, `--foreground`, fonts) to theme tokens in `@theme inline`. Dark mode follows `prefers-color-scheme`.
 - **Path alias:** `@/*` maps to the repo root.
+
+## Documentación de HookHub
+
+- Al editar README.md, usa # HookHub como título principal. Describe únicamente funciones que se puedan comprobar en el código actual y conserva los comandos de instalación y arranque.
