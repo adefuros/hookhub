@@ -1,3 +1,7 @@
+# HookHub
+
+HookHub es un catálogo curado de hooks de código abierto para Claude Code. La aplicación muestra una tarjeta por cada hook con una descripción de lo que hace y un enlace a su repositorio de GitHub, donde puedes leer el código fuente y las instrucciones de instalación.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
